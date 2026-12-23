@@ -14,6 +14,7 @@ Three wireless access technologies simulated in NS-2.35, each with five scenario
 | `FA2_Report_Ready_Pack/` | Self-contained evidence pack for writing the report. Start with `REPORT_GENERATION_CONTEXT.md`. |
 | `FA2_Lab_Kit/` | Small kit to run the three missions on **Kali Linux or Windows (WSL2)**: the mission code, `install_ns2.sh`, `run.sh`, `run_windows.bat`, `nam.sh`, and a check against the reference results. See its `README.md`. |
 | `FA2_Lab_Kit.zip` | ZIP of `FA2_Lab_Kit/`, for copying to a lab PC |
+| `Presentation/Build_Your_Own_Network_NS2.pptx` | 8-slide editable presentation (16:9, two slides per team member, speaker notes), built from the screenshots, graphs and measured results above. Uses the free Space Grotesk and Inter fonts. |
 | `FA2_Complete_Project.zip` | ZIP of `FA2_Network_Performance/` |
 | `FA2_Screenshots.zip` | The 43 screenshots, renamed by mission, with `INDEX.md` |
 | `FA2_Report_Ready_Pack.zip` | ZIP of `FA2_Report_Ready_Pack/` |
